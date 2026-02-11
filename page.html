@@ -56,10 +56,20 @@ h1{
   font-family:'Playfair Display', serif;
   font-size:40px;
   background:linear-gradient(45deg,#d4af37,#f5e6b3);
+
+  /* Standard property */
+  background-clip:text;
+
+  /* Webkit support (Chrome, Safari) */
   -webkit-background-clip:text;
+
+  /* Hide original text color */
+  color:transparent;
   -webkit-text-fill-color:transparent;
+
   letter-spacing:2px;
 }
+
 
 .tagline{
   color:#ccc;
